@@ -1,28 +1,27 @@
 {
-	"song": {
-		"player1": "marvin-shucks-shadow",
-		"events": [
+	"storyName": "",
+	"difficulties": "v3,Normal,old",
+	"hideFreeplay": false,
+	"weekBackground": "",
+	"weekBefore": "",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"",
+		"bf",
+		"gf"
+	],
+	"songs": [
+		[
+			"shucks",
+			"detg",
 			[
-				0,
-				[
-					[
-						"playVideo",
-						"door",
-						"HUD"
-					]
-				]
-			]
-		],
-		"gfVersion": "rose-shucks",
-		"player2": "detg-shadow",
-		"notes": [],
-		"splashSkin": "game/splashes/default",
-		"song": "shucks",
-		"validScore": true,
-		"stage": "shucks",
-		"needsVoices": true,
-		"arrowSkin": "game/notes/default",
-		"speed": 3.1,
-		"bpm": 195
-	}
+				82,
+				165,
+				235
+			],
+			75
+		]
+	],
+	"hideStoryMode": true,
+	"weekName": "filho-da-puta-do-caraio-pq-nao-trabalha"
 }
